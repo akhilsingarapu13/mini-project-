@@ -2,7 +2,7 @@ from flask import Flask, render_template, request
 import pickle
 
 
-model = pickle.load(open(r'C:\Users\akhil\OneDrive\Desktop\mini project\fuel2.pkl','rb'))
+model = pickle.load(open(r'C:\Users\akhil\Downloads\Fuel-Predication-Project-main\Fuel-Predication-Project-main\fuel.pkl','rb'))
 app=Flask(__name__)
 
 @app.route('/')
